@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lanterns and a letter</title>
+<meta name="claude:search" content="A romantic three-part web page. Tap a night sky to release glowing lanterns that each carry a sweet line, open a sealed envelope to read a love letter, then answer a yes or no question.">
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Caveat:wght@500&family=Lora:wght@400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section id="sky">
+  <canvas id="fw" aria-hidden="true"></canvas>
+  <h1>To my Amada</h1>
+  <p>Send up five lanterns to call the big one.</p>
+  <p id="line" aria-live="polite"></p>
+  <button id="release">Release a lantern</button>
+  <button id="go" aria-label="Open your letter" hidden><i class="ring"></i>Open me<i class="tassel"></i></button>
+</section>
+
+<section id="mail">
+  <button id="back">Back to the sky</button>
+  <h2>For you</h2>
+  <p id="hint">Tap the seal to open it.</p>
+  <button id="env" aria-expanded="false" aria-label="Open the envelope">
+    <span class="flap"></span><span class="seal">♥</span>
+  </button>
+  <div id="letter">
+    <p>To: Amada Ryhanna Garcia</p>
+    <p>Hi to the most beautiful woman in the whole world ♡.</p>
+    <p>To the best girl, Amada. First of I'm sorry for making you wait, and thank you because even though it took a whole week and a half, you still waited patiently. Amada, I'm sure I've already told you many times that I'm grateful because I got to meet you, but I want you to know that I am the happiest man in the whole world because I got to meet you and over time you became my girlfriend. Words alone cannot express how happy I am everyday ever since I met you. You are the first person who I look for when I wake up in the morning, the first person I want to talk to when I wake up and the last person I want tk talk to before I sleep. Your mere presence alone serves me great great happiness, just seeing your name pop-up on my notification instantly brightens my day and puts a smile on my face. You are the most wonderful person I have met, and I appreciate you with all my heart. I appreciate how you always make an effort to try and get to know me more and more, the way you ask me things like my favorite color, my favorite snacks, my hobbies and a lot more. I appreciate how you always puts a smile on my face even from the smallest things that you do. I appreciate how even if we have nothing to talk about, just sending each other reels or random things still serves as a way for us to talk to each other. I appreciate how you always compliment me (even though you get mad sometimes because my confidence can hit so low that I tend to refuse your compliments and say that I'm not handsome or something like that) but you still find ways to boost my confidence and tell me that I'm handsome, I really appreciate you for that, Ada. I appreciate how strong you are as a person and I appreciate how you show all your emotions to me who is a man despite being a manhater (I am truly the honored one)</p>
+    <p>You have become the highlight of my day. Without you, my day is incomplete. I want to be there for you when things get tough, I want to be the first person you think of whenever you're happy, I want to show you that I love you in every way possible despite the distance between us. You are my solace, Ada. You are my comfort, my happy pill, and the person I want to be with the most. You have become the one person I don't want to disappear, the person whose trust I never want to break, the person who makes me feel complete just by being in their presence. I am truly grateful that I got to meet you before Christmas eve. I am the luckiest and the happiest man alive knowing that you are my partner, my best friend, and my girlfriend (hihihi.)</p>
+    <p>You are like the song "Her" by Jvke the way my life lit up when we met, like the song "Buwan" by Juan Karlos from the song's line "ang iyong ganda'y umaabot sa buwan" with how beautiful you are not just physically but on the inside as well, like Arthur Nery's song "Di Nakakasawa" the way I can never get enough of you. Sounds cheesy but these songs reminds me of you so much, but the one song that reminds me of you the most is still "Balisong" by Rico Blanco, My favorite song for my most favorite person.</p>
+    <p>I love you, Ada. I love how you always asks me questions. I love how you're always checking up on me. Those small details are what made me fall for you, the way you ask so many questions when I tell you what interests me even though you barely know what it is about. I love how you always search up I'm saying just so you know what I'm talking about. I love your voice. I love the sound of your laugh, your giggles, and I especially love your voice when you sing. I could listen to you talk all day and never get tired of listening. I love when you tell me stories. I love how you're always reminding me that I matter to you. I love how supportive you are to me. And I love you so much, Amada. I hope that you always remember na I'm here for you. You can tell me anything, my Amada. I will always make sure that I'm there to support you no matter what. I want you to achieve all of your dreams, to catch your goals in life, and I want to be there for you no matter what happens</p>
+    <p>I love you, my Amada. Mahal na mahal kita</p>
+  </div>
+  <button id="close">Close the letter</button>
+  <button id="next">One more thing ♥</button>
+</section>
+
+<section id="ask">
+  <button id="back2">Back to the letter</button>
+  <div id="msg">
+    <p>Lastly, I know that nauna na 'yung chat ko nung Dec. 11, but the reason I asked you to wait was because I wanted to ask you with the right question. At the time (Dec. 11) I said "What do you think about putting a label between us" and I know that you already answered and that we're already together. But it just didn't sit right with me because I didn't use the right words and it felt like it wasn't done properly, so this time I want to do it the right way.</p>
+  </div>
+  <h2>Amada Ryhanna Garnica, would you like to be my girlfriend?</h2>
+  <div id="choices">
+    <button id="yes">Yes</button>
+    <button id="no">No</button>
+  </div>
+  <p id="reply" aria-live="polite"></p>
+</section>
+<script src="script.js"></script>
+</body>
+</html>
